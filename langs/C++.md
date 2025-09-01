@@ -1,0 +1,15 @@
+Stuff I want to learn more about:
+- [x] std::async
+- [x] virtual functions
+- [x] multithreading
+- [x] std::function
+- [x] templates
+- [x] lambda functions
+- [ ] std::promise, std::future
+- [x] rvalues, lvalues, &, && etc.
+- [x] std::move,std::forward
+- [ ] ... args
+- [x] decltype
+- [ ] std::variant, std::visit
+- [ ] Socket Programming
+- [ ] Graphics Programming (OpenGL more, VULKAN maybe)
